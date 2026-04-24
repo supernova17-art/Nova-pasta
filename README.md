@@ -3,7 +3,7 @@
 Aplicacao desktop em Java Swing com UI moderna (estilo website), cores vibrantes e layout adaptavel ao tamanho da janela.
 
 ## Estrutura simples (pasta unica)
-- `src/` codigo fonte completo
+- `school/` codigo fonte completo
 - `run.ps1` build/run
 - `README.md` guia rapido
 - `RELATORIO_PROJETO.md` relatorio academico

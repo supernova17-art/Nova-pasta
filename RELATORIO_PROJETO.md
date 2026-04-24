@@ -20,7 +20,7 @@ O sistema permite gerir alunos, professores, cursos, matriculas, utilizadores e 
 
 ## 4. Estrutura Final (Pasta Unica e Simples)
 Estrutura final do projeto:
-- `src/` codigo fonte
+- `school/` codigo fonte
 - `run.ps1` script de build e execucao
 - `README.md` guia rapido
 - `.gitignore`
@@ -104,4 +104,3 @@ Nota: atualmente a validacao principal foi feita por build e verificacao funcion
 ## 11. Conclusao
 O projeto cumpre os objetivos da UC ao demonstrar aplicacao pratica de POO num sistema funcional.  
 A refatoracao melhorou significativamente a organizacao interna, mantendo todas as funcionalidades e tornando o codigo mais claro para manutencao, evolucao e apresentacao academica.
-

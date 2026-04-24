@@ -6,7 +6,7 @@
 
 $ErrorActionPreference = "Stop"
 
-$src = Join-Path $PSScriptRoot "src"
+$src = Join-Path $PSScriptRoot "school"
 $out = Join-Path $PSScriptRoot "out"
 
 function Compile {
